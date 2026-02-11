@@ -1,0 +1,27 @@
+# Build & Target
+target/
+build/
+bin/
+test-output/
+
+# Logs
+logs/
+*.log
+
+# Screenshots
+screenshots/
+
+# Compiled files
+*.class
+
+# App files (optional - if large)
+*.apk
+*.aab
+*.ipa
+
+# Node (if used)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
